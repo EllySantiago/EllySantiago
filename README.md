@@ -1,10 +1,3 @@
-# como dizem os mais sábios:
-
-<div align="center">
-  <img src="./assets/banner.png" width="100%" alt="brasão - je crois en moi"/>
-</div>
-
-<br>
 
 #  Olá, eu sou Drielly Santiago S2
 
