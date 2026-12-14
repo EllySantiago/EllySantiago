@@ -10,7 +10,7 @@ Base em logística e gestão de processos, com projetos de automação em Python
 ## 📌 Projetos em destaque
 
 ```
-driellysantos@dev
+driellysantos
 ```
 
 ```
