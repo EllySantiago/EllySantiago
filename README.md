@@ -25,7 +25,7 @@ business-com-ia/           -> Pixel art offline no navegador; estudo de fluxo [2
 agentes-de-abba/           -> Esteira de 12 agentes de IA em 4 trios, com     [em desenvolvimento]
                                           fichas, regras e critérios de parada.
 
-sos-cidade-5p/             -> Projeto em equipe (Cesar School): plataforma    [2026]
+sos-cidade-5p.-copy/             -> Projeto em equipe (Cesar School): plataforma    [2026]
                                           de problemas urbanos. Fui responsável pela
                                           segurança: 10 itens corrigidos (autenticação,
                                           JWT, anonimização) e análise sob a LGPD.
@@ -39,7 +39,7 @@ facepe/                    -> Dois projetos (bolsista e voluntária) em        [
                                           5W2H e Ishikawa.
 ```
 
-🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [Agentes de Abba](https://github.com/EllySantiago/Agentes-de-Abba-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/kaykyDias04/SOS_Cidade_5P) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
+🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [Agentes de Abba](https://github.com/EllySantiago/Agentes-de-Abba-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Escola_5P.-copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
 
 
 ---
