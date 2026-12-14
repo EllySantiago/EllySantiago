@@ -110,7 +110,7 @@ facepe/                    -> Dois projetos (bolsista e voluntária) em        [
 
 
 ```
-driellysantos@dev
+driellysantos
 ```
 
 ```
