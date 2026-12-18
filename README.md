@@ -86,34 +86,28 @@ Hobby          : Insistir no impossível até provar que é possível ^-^
 
 <table width="100%" align="center">
   <tr>
-    <td width="35%" valign="middle" align="right">
+    <td width="32%" valign="middle" align="right">
       Pesquisa &nbsp;•<br><br>
-      Observação &nbsp;•<br><br>
-      Curiosidade &nbsp;•<br><br>
+      Detalhismo &nbsp;•<br><br>
       Autocontrole &nbsp;•<br><br>
       Documentação &nbsp;•<br><br>
       Visão sistêmica &nbsp;•<br><br>
-      Aprendizado rápido &nbsp;•
+      Pensamento lógico &nbsp;•<br><br>
+      Inteligência emocional &nbsp;•
     </td>
-    <td width="30%" valign="middle" align="center">
-      <img src="./assets/sakura.jpg" width="280" alt="sakura"/>
+    <td width="36%" valign="middle" align="center">
+      <img src="./assets/sakura.jpg" width="340" alt="sakura"/>
     </td>
-    <td width="35%" valign="middle" align="left">
-      •&nbsp; Detalhismo<br><br>
+    <td width="32%" valign="middle" align="left">
       •&nbsp; Resiliência<br><br>
+      •&nbsp; Observação<br><br>
+      •&nbsp; Curiosidade<br><br>
       •&nbsp; Comunicação<br><br>
       •&nbsp; Planejamento<br><br>
       •&nbsp; Adaptabilidade<br><br>
-      •&nbsp; Pensamento lógico<br><br>
-      •&nbsp; Inteligência emocional
+      •&nbsp; Aprendizado rápido
     </td>
   </tr>
 </table>
 
 ---
-
-
-<div align="center">
-  <sub>Cada dia é uma nova oportunidade de viver como se fosse a primeira vez
-  </sub>
-</div>
