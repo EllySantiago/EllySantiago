@@ -8,10 +8,7 @@ Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Dese
 ---
 ## Projetos:
 
-
-
-
-## destaque — em equipe
+## Em destaque — Em grupo
 
 ```text
 sos-cidade-5p.-copy/           -> Projeto em equipe (Cesar School): plataforma de      [2026]
@@ -33,7 +30,7 @@ facepe/                        -> Dois projetos (bolsista e voluntária) em     
                                   e Ishikawa.
 ```
 
-## destaque — Pessoais
+## Em destaque — Pessoais
 
 ```text
 world-news/                    -> Bot que lê feeds RSS e publica resumos em PT         [2026]
