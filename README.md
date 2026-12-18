@@ -8,11 +8,10 @@ Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Dese
 ---
 ## Projetos:
 
-```
-driellysantos
-```
 
-## 🤝 Projetos em destaque — em equipe
+
+
+## destaque — em equipe
 
 ```text
 sos-cidade-5p.-copy/           -> Projeto em equipe (Cesar School): plataforma de      [2026]
@@ -34,7 +33,7 @@ facepe/                        -> Dois projetos (bolsista e voluntária) em     
                                   e Ishikawa.
 ```
 
-## 🚀 Projetos em destaque — Pessoais
+## destaque — Pessoais
 
 ```text
 world-news/                    -> Bot que lê feeds RSS e publica resumos em PT         [2026]
