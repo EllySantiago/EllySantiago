@@ -14,7 +14,7 @@ driellysantos
 ```
 
 ```
-world-news/                -> Bot que lê feeds RSS e publica resumos em PT no Discord, com LLM, testes (pytest) e                            [2026]
+world-news/                -> Bot que lê feeds RSS e publica resumos em PT no Discord, com LLM, testes (pytest) e  [2026]
                                           
                                           execução diária no GitHub Actions.
 
