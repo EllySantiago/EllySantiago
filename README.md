@@ -56,7 +56,7 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de flux
 
 <table width="100%">
   <tr>
-    <td width="80%">
+    <td width="85%">
       <pre>
 driellysantos
 -----------
@@ -73,7 +73,7 @@ Hobby          : Insistir no impossível até provar que é possível
 "No pain, no gain"
       </pre>
     </td>
-    <td width="20%" valign="middle" align="center">
+    <td width="30%" valign="middle" align="center">
       <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
     </td>
   </tr>
