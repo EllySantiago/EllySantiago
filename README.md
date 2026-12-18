@@ -3,7 +3,7 @@
 
 Estudante de ADS | Análise de Sistemas, Automação e IA aplicada
 
-Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Desenolvimento de Sistemas pela CESAR School, esses são alguns dos meus projetos que apliquei as habilidades que aprendi na pratica:
+Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Desenolvimento de Sistemas pela CESAR School, esses são alguns dos meus projetos onde aplico o que aprendi na pratica:
 
 ---
 ## Projetos:
