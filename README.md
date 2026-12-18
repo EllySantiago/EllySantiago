@@ -68,7 +68,9 @@ Metodologias   : Kanban . Scrum . MoSCoW . 5W2H . Ishikawa                      
 Cibersegurança : Autenticação . JWT . LGPD
 &nbsp;
 &nbsp;
-Hobby          : Insistir no impossível até provar que é possível                          *S2*
+&nbsp;
+Hobby          : Insistir no impossível até provar que é possível                         ^-^
+&nbsp;
 "No pain, no gain"                                                                          ♠
       </pre>
     </td>
