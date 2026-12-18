@@ -12,10 +12,11 @@ Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Dese
 
 ```text
 sos-cidade-5p.-copy/           -> Projeto em equipe (Cesar School): plataforma de                             [2026]
-                                  problemas urbanos. Fui responsável por segurança:
-                                  10 itens (autenticação, JWT, anonimização) e LGPD,
-                                  toda a documentação relacionada, testes da versão
-                                  mobile e desenvolvimento mobile. O projeto visava
+                                  problemas urbanos. Fui tech lead da parte de
+                                  segurança: 10 itens (autenticação, JWT,
+                                  anonimização) e LGPD, toda a documentação
+                                  relacionada, testes da versão mobile e colaborei
+                                  com desenvolvimento mobile. O projeto visava
                                   receber denúncias de problemas urbanos comuns,
                                   como falhas na iluminação pública e buracos na
                                   via, entre outros.
@@ -39,9 +40,9 @@ world-news/                    -> Bot que lê feeds RSS e publica resumos em PT 
 
 business-com-ia/               -> Pixel art offline no navegador; estudo de fluxo                             [2026]
                                   com duas IAs (Claude + Gemini). Foi aqui que
-                                  desenvolvi minha habilidade de prototipar e onde
-                                  aprendi a documentar mais rápido o que a IA
-                                  desenvolve. O pixel art é um projeto para
+                                  desenvolvi minha habilidade de prototipar com
+                                  HTML para validar design e testar funcionalidade
+                                  manualmente. O pixel art é um projeto para
                                   transformar imagens comuns em arte pixel; o
                                   objetivo inicial era criar ícones, e é aqui onde
                                   coloco meus experimentos com IA que considero
