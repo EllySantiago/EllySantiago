@@ -54,10 +54,9 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de flux
 
 ## 🛠️ Tecnologias
 
-<table width="100%">
-  <tr>
-    <td>
-      <pre>
+<img src="./assets/roses.jpg" width="220" align="right" alt="xadrez"/>
+
+<pre>
 driellysantos
 -----------
 Stack          : Python . Java . TypeScript . HTML/JS
@@ -71,14 +70,11 @@ Cibersegurança : Autenticação . JWT . LGPD
 Hobby          : Insistir no impossível até provar que é possível
 
 "No pain, no gain"
-      </pre>
-    </td>
-    <td width="240" valign="middle" align="center">
-      <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
-    </td>
-  </tr>
-</table>
+</pre>
 
+<br clear="right"/>
+
+---
 ---
 
 
