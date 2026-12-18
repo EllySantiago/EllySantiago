@@ -11,7 +11,7 @@ Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Dese
 ## Em destaque — Em grupo
 
 ```text
-sos-cidade-5p.-copy/           -> Projeto em equipe (Cesar School): plataforma de                             [2026]
+sos-cidade-5p-copy/           -> Projeto em equipe (Cesar School): plataforma de                             [2026]
                                   problemas urbanos. Fui tech lead da parte de
                                   segurança: 10 itens (autenticação, JWT,
                                   anonimização) e LGPD, toda a documentação
@@ -49,7 +49,7 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de flux
                                   bons.
 ```
 
-🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Escola_5P.-copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
+🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Cidade_5P_copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
 
 
 ## 🛠️ Tecnologias
