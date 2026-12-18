@@ -3,7 +3,7 @@
 
 Estudante de ADS | Análise de Sistemas, Automação e IA aplicada
 
-Base em logística e gestão de processos, com projetos de automação em Python, fluxos multi-IA e agentes. Busco estágio ou posição júnior em tecnologia.
+Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Desenolvimento de Sistemas pela CESAR School, esses são alguns dos meus projetos que apliquei as habilidades que aprendi na pratica:
 
 ---
 
