@@ -56,12 +56,12 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de flux
 
 <table width="100%">
   <tr>
-    <td width="100%">
+    <td>
       <pre>
 driellysantos
 -----------
 Stack          : Python . Java . TypeScript . HTML/JS
-Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions
 Qualidade      : pytest . Git/GitHub . Docker . Análise de dados
 Prototipagem   : HTML . CSS . JS . Figma
 Metodologias   : Kanban . Scrum . MoSCoW . 5W2H . Ishikawa
@@ -73,13 +73,14 @@ Hobby          : Insistir no impossível até provar que é possível
 "No pain, no gain"
       </pre>
     </td>
-    <td valign="middle" align="right">
+    <td width="240" valign="middle" align="center">
       <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
     </td>
   </tr>
 </table>
 
 ---
+
 
 ## ⚔️ Habilidades
 
