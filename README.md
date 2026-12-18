@@ -14,8 +14,8 @@ driellysantos
 ```
 
 ```
-world-news/                -> Bot que lê feeds RSS e publica resumos em PT    [2026]
-                                          no Discord, com LLM, testes (pytest) e
+world-news/                -> Bot que lê feeds RSS e publica resumos em PT no Discord, com LLM, testes (pytest) e                            [2026]
+                                          
                                           execução diária no GitHub Actions.
 
 business-com-ia/           -> Pixel art offline no navegador; estudo de fluxo [2026]
