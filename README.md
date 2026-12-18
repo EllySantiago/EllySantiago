@@ -86,37 +86,29 @@ Hobby          : Insistir no impossível até provar que é possível ^-^
 
 <table width="100%" align="center">
   <tr>
-    <td width="35%" valign="middle" align="left">
-      <ul>
-        <li>Curiosidade</li>
-        <li>Observação</li>
-        <li>Pesquisa</li>
-        <li>Documentação</li>
-        <li>Detalhismo</li>
-        <li>Pensamento lógico</li>
-        <li>Visão sistêmica</li>
-      </ul>
+    <td width="35%" valign="middle" align="right">
+      Pesquisa &nbsp;•<br><br>
+      Observação &nbsp;•<br><br>
+      Curiosidade &nbsp;•<br><br>
+      Autocontrole &nbsp;•<br><br>
+      Documentação &nbsp;•<br><br>
+      Visão sistêmica &nbsp;•<br><br>
+      Aprendizado rápido &nbsp;•
     </td>
     <td width="30%" valign="middle" align="center">
-      <img src="./assets/sakura.jpg" width="220" alt="sakura"/>
+      <img src="./assets/sakura.jpg" width="280" alt="sakura"/>
     </td>
     <td width="35%" valign="middle" align="left">
-      <ul>
-        <li>Resiliência</li>
-        <li>Inteligência emocional</li>
-        <li>Autocontrole</li>
-        <li>Adaptabilidade</li>
-        <li>Aprendizado rápido</li>
-        <li>Planejamento</li>
-        <li>Comunicação</li>
-      </ul>
+      •&nbsp; Detalhismo<br><br>
+      •&nbsp; Resiliência<br><br>
+      •&nbsp; Comunicação<br><br>
+      •&nbsp; Planejamento<br><br>
+      •&nbsp; Adaptabilidade<br><br>
+      •&nbsp; Pensamento lógico<br><br>
+      •&nbsp; Inteligência emocional
     </td>
   </tr>
 </table>
-
----
-</ul>
-<br clear="right"/>
 
 ---
 
