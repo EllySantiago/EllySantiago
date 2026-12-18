@@ -82,29 +82,39 @@ Hobby          : Insistir no impossível até provar que é possível ^-^
 
 ---
 
----
-
 ## ⚔️ Habilidades
 
-<div align="center">
-  <img src="./assets/sakura.jpg" width="220" align="right" alt="sakura"/>
-</div>
-<ul>
-<li>Resiliência</li>
+<table width="100%" align="center">
+  <tr>
+    <td width="35%" valign="middle" align="left">
+      <ul>
+        <li>Curiosidade</li>
+        <li>Observação</li>
+        <li>Pesquisa</li>
+        <li>Documentação</li>
+        <li>Detalhismo</li>
+        <li>Pensamento lógico</li>
+        <li>Visão sistêmica</li>
+      </ul>
+    </td>
+    <td width="30%" valign="middle" align="center">
+      <img src="./assets/sakura.jpg" width="220" alt="sakura"/>
+    </td>
+    <td width="35%" valign="middle" align="left">
+      <ul>
+        <li>Resiliência</li>
+        <li>Inteligência emocional</li>
+        <li>Autocontrole</li>
+        <li>Adaptabilidade</li>
+        <li>Aprendizado rápido</li>
+        <li>Planejamento</li>
+        <li>Comunicação</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-<li>Inteligência emocional</li>
-
-<li>Organização</li>
-
-<li>Adaptabilidade</li>
-
-<li>Escuta ativa</li>
-
-<li>Visão sistêmica</li>
-<li>Comunicação</li>
-<li>Olhar crítico</li>
-
-<li>Detalhismo</li>
+---
 </ul>
 <br clear="right"/>
 
