@@ -73,7 +73,7 @@ Hobby          : Insistir no impossível até provar que é possível
 "No pain, no gain"
       </pre>
     </td>
-    <td width="40%" valign="middle" align="center">
+    <td width="70%" valign="middle" align="center">
       <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
     </td>
   </tr>
