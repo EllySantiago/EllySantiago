@@ -69,7 +69,7 @@ Cibersegurança : Autenticação . JWT . LGPD
 &nbsp;
 &nbsp;
 &nbsp;
-Hobby          : Insistir no impossível até provar que é possível                         ^-^
+Hobby          : Insistir no impossível até provar que é possível ^-^
 &nbsp;
 "No pain, no gain"                                                                          ♠
       </pre>
