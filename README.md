@@ -50,32 +50,35 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de flux
 ```
 
 🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Escola_5P.-copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
+
+
 ## 🛠️ Tecnologias
 
-<table>
+<table width="100%">
   <tr>
-    <td>
+    <td width="100%">
       <pre>
 driellysantos
 -----------
 Stack          : Python . Java . TypeScript . HTML/JS
-Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions
+Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 Qualidade      : pytest . Git/GitHub . Docker . Análise de dados
 Prototipagem   : HTML . CSS . JS . Figma
 Metodologias   : Kanban . Scrum . MoSCoW . 5W2H . Ishikawa
 Cibersegurança : Autenticação . JWT . LGPD
-
-
+&nbsp;
+&nbsp;
 Hobby          : Insistir no impossível até provar que é possível
 
 "No pain, no gain"
       </pre>
     </td>
-    <td valign="middle" align="center">
-      &nbsp;&nbsp;&nbsp;<img src="./assets/roses.jpg" width="220" alt="xadrez"/>&nbsp;&nbsp;&nbsp;
+    <td valign="middle" align="right">
+      <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
     </td>
   </tr>
 </table>
+
 ---
 
 ## ⚔️ Habilidades
