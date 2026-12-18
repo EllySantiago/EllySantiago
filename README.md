@@ -91,7 +91,7 @@ Hobby          : Insistir no impossível até provar que é possível ^-^
       Detalhismo &nbsp;•<br><br>
       Autocontrole &nbsp;•<br><br>
       Documentação &nbsp;•<br><br>
-      Visão  Sistêmica &nbsp;•<br><br>
+      Análise sistêmica &nbsp;•<br><br>
       Pensamento lógico &nbsp;•<br><br>
       Inteligência emocional &nbsp;•
     </td>
