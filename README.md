@@ -6,40 +6,54 @@ Estudante de ADS | Análise de Sistemas, Automação e IA aplicada
 Sou formada em logística pela ETEPAM e atualmente estou cursando Analise e Desenolvimento de Sistemas pela CESAR School, esses são alguns dos meus projetos que apliquei as habilidades que aprendi na pratica:
 
 ---
-
-## 📌 Projetos em destaque
+## Projetos:
 
 ```
 driellysantos
 ```
 
-```
-world-news/                -> Bot que lê feeds RSS e publica resumos em PT no Discord, com LLM, testes (pytest) e  [2026]
-                                          
-                                          execução diária no GitHub Actions.
+## 🤝 Projetos em destaque — em equipe
 
-business-com-ia/           -> Pixel art offline no navegador; estudo de fluxo [2026]
-                                          com duas IAs (Claude + Gemini), 10 versões
-                                          documentadas.
+```text
+sos-cidade-5p.-copy/           -> Projeto em equipe (Cesar School): plataforma de      [2026]
+                                  problemas urbanos. Fui responsável por segurança:
+                                  10 itens (autenticação, JWT, anonimização) e
+                                  LGPD, toda a documentação relacionada, testes da
+                                  versão mobile e desenvolvimento mobile. O projeto
+                                  visava receber denúncias de problemas urbanos
+                                  comuns, como falhas na iluminação pública e
+                                  buracos na via, entre outros.
 
-agentes-de-abba/           -> Esteira de 12 agentes de IA em 4 trios, com     [em desenvolvimento]
-                                          fichas, regras e critérios de parada.
+marketplace-economia-criativa/ -> Projeto em equipe (Cesar School): marketplace        [2026]
+                                  de economia criativa de Pernambuco. Colaborei
+                                  com o backlog MoSCoW, HU01-HU16, caso de uso e
+                                  DER.
 
-sos-cidade-5p.-copy/             -> Projeto em equipe (Cesar School): plataforma    [2026]
-                                          de problemas urbanos. Fui responsável pela
-                                          segurança: 10 itens corrigidos (autenticação,
-                                          JWT, anonimização) e análise sob a LGPD.
-
-marketplace-economia-criativa/ -> Projeto em equipe (Cesar School): marketplace [2026]
-                                          de economia criativa de Pernambuco. Backlog
-                                          MoSCoW, HU01-HU16, caso de uso e DER.
-
-facepe/                    -> Dois projetos (bolsista e voluntária) em        [2023-2024]
-                                          tecnologias logísticas, aplicando Kanban,
-                                          5W2H e Ishikawa.
+facepe/                        -> Dois projetos (bolsista e voluntária) em             [2022-2023]
+                                  tecnologias logísticas, aplicando Kanban, 5W2H
+                                  e Ishikawa.
 ```
 
-🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [Agentes de Abba](https://github.com/EllySantiago/Agentes-de-Abba-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Escola_5P.-copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
+## 🚀 Projetos em destaque — Pessoais
+
+```text
+world-news/                    -> Bot que lê feeds RSS e publica resumos em PT         [2026]
+                                  no Discord, com LLM, testes (pytest) e execução
+                                  diária no GitHub Actions, uso para acompanhar
+                                  casos de cybercriminosos e novas tecnologias.
+
+business-com-ia/               -> Pixel art offline no navegador; estudo de fluxo      [2026]
+                                  com duas IAs (Claude + Gemini). Foi aqui que
+                                  desenvolvi minha habilidade de prototipar e onde
+                                  aprendi a documentar mais rápido o que a IA
+                                  desenvolve. O pixel art é um projeto para
+                                  transformar imagens comuns em arte pixel; o
+                                  objetivo inicial era criar ícones, e é aqui onde
+                                  coloco meus experimentos com IA que considero
+                                  bons.
+```
+
+🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Escola_5P.-copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
 
 
 ---
