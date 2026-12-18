@@ -140,14 +140,21 @@ Hobby        : Insistir no impossivel ate provar que é possivel
   <img src="./assets/sakura.jpg" width="220" align="right" alt="sakura"/>
 </div>
 <ul>
-<li>Organização e planejamento</li>
-<li>Trabalho em equipe multidisciplinar</li>
-<li>Comunicação interpessoal</li>
-<li>Proatividade e adaptabilidade</li>
-<li>Pensamento crítico sobre o uso de IA</li>
-<li>Gestão de fluxos e processos</li>
+<li>Resiliência</li>
+
 <li>Inteligência emocional</li>
-<li>Metodologia científica</li>
+
+<li>Organização</li>
+
+<li>Adaptabilidade</li>
+
+<li>Escuta ativa</li>
+
+<li>Visão sistêmica</li>
+<li>Comunicação</li>
+<li>Olhar crítico</li>
+
+<li>Detalhismo</li>
 </ul>
 <br clear="right"/>
 
