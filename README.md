@@ -5,6 +5,35 @@ Estudante de ADS | Análise de Sistemas, Automação e IA aplicada
 Sou formada em Logística pela ETEPAM e atualmente estou cursando Análise e Desenvolvimento de Sistemas pela CESAR School. Esses são alguns dos meus projetos onde aplico o que aprendi na prática:
 
 ---
+## 🛠️ Tecnologias
+
+<table width="100%">
+  <tr>
+    <td>
+      <pre>
+driellysantos
+-----------
+Stack          : Python . Java . TypeScript . HTML/JS                        ♣
+Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions
+Qualidade      : pytest . Git/GitHub . Docker . Análise de dados             ♥
+Prototipagem   : HTML . CSS . JS . Figma
+Metodologias   : Kanban . Scrum . MoSCoW . 5W2H . Ishikawa                   ♦
+Cibersegurança : Autenticação . JWT . LGPD
+&nbsp;
+&nbsp;
+&nbsp;
+Hobby          : Insistir no impossível até provar que é possível ^-^
+&nbsp;
+"No pain, no gain"                                                           ♠
+      </pre>
+    </td>
+    <td width="240" valign="middle" align="center">
+      <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## Projetos:
 
@@ -49,35 +78,7 @@ business-com-ia/               -> Pixel art offline no navegador; estudo de     
 
 🔗 [World News](https://github.com/EllySantiago/World-News) &nbsp;•&nbsp; 🔗 [Business com IA](https://github.com/EllySantiago/Bussines-com-ia-) &nbsp;•&nbsp; 🔗 [SOS Cidade 5P](https://github.com/EllySantiago/SOS_Cidade_5P_copy) &nbsp;•&nbsp; 🔗 [Marketplace da Economia Criativa](https://github.com/thainapontes/Marketplace-da-economia-criativa)
 
-## 🛠️ Tecnologias
 
-<table width="100%">
-  <tr>
-    <td>
-      <pre>
-driellysantos
------------
-Stack          : Python . Java . TypeScript . HTML/JS                        ♣
-Automação/IA   : APIs de LLM . Prompts . RSS . Webhooks . GitHub Actions
-Qualidade      : pytest . Git/GitHub . Docker . Análise de dados             ♥
-Prototipagem   : HTML . CSS . JS . Figma
-Metodologias   : Kanban . Scrum . MoSCoW . 5W2H . Ishikawa                   ♦
-Cibersegurança : Autenticação . JWT . LGPD
-&nbsp;
-&nbsp;
-&nbsp;
-Hobby          : Insistir no impossível até provar que é possível ^-^
-&nbsp;
-"No pain, no gain"                                                           ♠
-      </pre>
-    </td>
-    <td width="240" valign="middle" align="center">
-      <img src="./assets/roses.jpg" width="220" alt="xadrez"/>
-    </td>
-  </tr>
-</table>
-
----
 
 ## ⚔️ Habilidades
 
