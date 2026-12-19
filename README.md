@@ -26,9 +26,6 @@ marketplace-economia-criativa/ -> Projeto em equipe (Cesar School): marketplace 
                                   com o backlog MoSCoW, HU01-HU16, caso de uso e
                                   DER.
 
-facepe/                        -> Dois projetos (bolsista e voluntária) em        [2022-2023]
-                                  tecnologias logísticas, aplicando Kanban, 5W2H
-                                  e Ishikawa em empresas reais.
 ```
 
 ## Em destaque — Pessoais
