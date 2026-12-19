@@ -20,7 +20,7 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: EllySantiago
-          outputs: |
+         outputs: |
             dist/github-snake.svg?color_snake=#7A0010&color_dots=#f0f0f0,#fff3b0,#ffd166,#f4a261,#d48806
             dist/github-snake-dark.svg?color_snake=#7A0010&color_dots=#161b22,#4a3b00,#8a6d00,#c9a000,#ffd700
 
