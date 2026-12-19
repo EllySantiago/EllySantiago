@@ -1,9 +1,10 @@
 # Olá, eu sou Drielly Santiago S2
 
-Estudante de ADS | Análise de Sistemas, Automação e IA aplicada
+Estudante de ADS na **CESAR School** | Técnica em **Logística (ETEPAM)**
 
-Sou formada em Logística pela ETEPAM e atualmente estou cursando Análise e Desenvolvimento de Sistemas pela CESAR School. Esses são alguns dos meus projetos onde aplico o que aprendi na prática:
+Atuo na interseção entre **Análise de Sistemas, Automação com IA e Qualidade de Software**. Tenho experiência em projetos acadêmicos e pessoais envolvendo liderança técnica em segurança (autenticação, JWT, LGPD), modelagem e requisitos (MoSCoW, DER, casos de uso), documentação, testes com `pytest` e prototipagem web.
 
+Abaixo estão alguns dos projetos onde coloco isso em prática:
 ---
 ## 🛠️ Tecnologias
 
