@@ -2,9 +2,9 @@
 
 Estudante de ADS na **CESAR School** | Técnica em **Logística (ETEPAM)**
 
-Atuo na interseção entre **Análise de Sistemas, Automação com IA e Qualidade de Software**. Tenho experiência em projetos acadêmicos e pessoais envolvendo liderança técnica em segurança (autenticação, JWT, LGPD), modelagem e requisitos (MoSCoW, DER, casos de uso), documentação, testes com `pytest` e prototipagem web.
+Atuo na interseção entre **Análise de Sistemas, Automação com IA, Qualidade de Software e Analise de processos**. Tenho experiência em projetos acadêmicos e pessoais envolvendo liderança técnica em segurança (autenticação, JWT, LGPD), modelagem e requisitos (MoSCoW, DER, casos de uso), documentação, testes com `pytest` e prototipagem web.
 
-Abaixo estão alguns dos projetos onde coloco isso em prática:
+Abaixo estão algumas tecnologias que uso e projetos onde coloco isso em prática:
 ---
 ## 🛠️ Tecnologias
 
